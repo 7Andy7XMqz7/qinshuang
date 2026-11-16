@@ -1,3 +1,4 @@
 .tmp-tool-results/
 *.tmp
 .DS_Store
+*.zip
